@@ -6,7 +6,7 @@
 - 2026-11-11 : suppression en mode "chaque visite" : supprime l'URL entiere (Firefox ne sait pas supprimer une visite isolee), avec avertissement explicite
 - 2026-11-11 : raccourci Ctrl+H : impossible, teste dans Firefox 160 (le Ctrl+H de Firefox, panneau d'historique, gagne sur celui de l'extension) ; on garde Alt+Shift+H, modifiable dans about:addons
 - 2026-11-11 : clic sur le nombre de visites d'une page = vue de cette seule page avec toutes ses visites, filtres ignores, Echap ou bouton pour revenir
-- 2026-11-11 : installation permanente : signature AMO en canal "unlisted" (non publique) via npm run sign
+- 2026-11-11 : installation permanente : publication publique sur AMO ("Gestion via le site", listed) faite par l utilisateur lui-meme ; categories Outils de recherche + Securite et vie privee ; licence personnalisee EUPL-1.2 ; `npm run sign` (unlisted) reste disponible
 - 2026-11-11 : cache des visites : les visites de chaque URL sont gardees en IndexedDB (store `visits`) entre deux ouvertures ; une entree n'est reutilisee que si la derniere visite et le nombre de visites de l'URL sont inchanges
 - 2026-11-11 : vue d'une page : bouton "Supprimer cette page" dans la barre de la vue, avec confirmation indiquant le nombre de visites
 - 2026-11-11 : depot : GitHub OmniEurope/FireHistory, branches `main` (defaut) et `develop` uniquement ; travail sur develop, puis tout sur main
