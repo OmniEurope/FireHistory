@@ -2,8 +2,11 @@
 
 > Canonical project instruction source for every agent. `CLAUDE.md` only imports this file.
 
-Global rules (French output, zero fake, no Python tooling, git and test rules) come from the user-level
-configuration and apply unchanged. Only project-specific rules live here. Project override: none.
+Project override: none.
+
+## Rules inherited from the global configuration - do not duplicate here
+
+The user-level configuration (`C:\Dev\_Generic\global\AGENTS.md`, loaded by Claude and Codex, plus `~/.claude/CLAUDE.md` and the `inject-global-rules` hook) already carries the output format, tone, zero-fake contract, Python ban, suggestions contract, Git, commit and test rules; they apply here unchanged. Add a rule below **only** when it is specific to this project or deliberately overrides a global one, and state the override explicitly.
 
 ## Project
 
