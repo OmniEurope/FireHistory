@@ -48,3 +48,11 @@ pick `dist/manifest.json`.
 - Performance: the list is virtualized (fixed 44 px rows); never render all rows. Visits are fetched lazily
   per URL and only for URLs that can match the current filters.
 - Privacy: private-browsing tabs are never indexed; the index stays local (IndexedDB of the extension).
+
+## Git policy
+
+Global Git rules apply (work on `develop`, `main`/`master` protected, commit often, full suite before push).
+
+## Session resume
+
+On startup, if `.claude/handoff.md` exists, read it to restore context from the previous session.
