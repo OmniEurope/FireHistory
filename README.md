@@ -15,7 +15,7 @@ The interface is in French.
 
 ## Install
 
-FireHistory is being published on addons.mozilla.org; the link will be added here once it is live.
+Install FireHistory from addons.mozilla.org: https://addons.mozilla.org/firefox/addon/firehistory/
 
 ## Development
 
